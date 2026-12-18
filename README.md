@@ -257,3 +257,5 @@ DOI: [https://doi.org/10.1137/15M1054183](https://doi.org/10.1137/15M1054183)
   url     = {https://doi.org/10.1137/15M1054183}
 }
 ```
+## License
+MIT
